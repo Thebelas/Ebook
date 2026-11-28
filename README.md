@@ -13,14 +13,14 @@
 
 ## 🎨 Paleta de colores amarillo
 
-| Color | Código | Para qué |
-| :---: | :---: | :--- |
-| 🟡 Amarillo Fuerte | `#FFC400` | Títulos y botones |
-| 🟡 Amarillo Sol | `#FFEB3B` | Fondos claros |
-| 🟡 Amarillo Dorado | `#FFB300` | Bordes y detalles |
-| 🟡 Amarillo Suave | `#FFF9C4` | Fondo de tarjetas |
-| ⚪ Blanco | `#FFFFFF` | Fondo principal |
-| 🟡 Amarillo Quemado | `#FF8F00` | Texto importante |
+| Color | Código |
+| :---: | :---: |
+| 🟡 | `#FFC400` |
+| 🟡 | `#FFEB3B` |
+| 🟡 | `#FFB300` |
+| 🟡 | `#FFF9C4` |
+| ⚪ | `#FFFFFF` |
+| 🟡 | `#FF8F00` |
 
 ---
 
