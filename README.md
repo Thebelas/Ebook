@@ -1,13 +1,11 @@
-<div align="center">
+<div style="background-color:#FFC400; color:#FFFFFF; padding:30px; border-radius:15px;" align="center">
 
 # 💛 The Belas pro - B13 💛
 ### La vista del mundo en un recuerdo
 
-![Amarillo](https://img.shields.io/badge/Amarillo-FFC400?style=for-the-badge)
+![Amarillo](https://img.shields.io/badge/Amarillo-FFC400?style=for-the-badge&logoColor=white&labelColor=FFC400&color=FFC400)
 ![Blanco](https://img.shields.io/badge/Blanco-FFFFFF?style=for-the-badge&color=white)
 ![Dorado](https://img.shields.io/badge/Dorado-FFB300?style=for-the-badge)
-
-</div>
 
 ---
 
@@ -38,10 +36,8 @@
 
 ---
 
-<div align="center">
-
 ### ✨ 2026. Thebelaspro Estudio B13 ✨
 
-**[WhatsApp](https://wa.me/TU_NUMERO) | [Instagram](https://instagram.com/the_belas_mas_pro)**
+**[WhatsApp] | [Instagram]**
 
 </div>
